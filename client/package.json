@@ -21,14 +21,15 @@
     "react-markdown": "^10.1.0",
     "react-router-dom": "^6.21.1",
     "react-scripts": "5.0.1",
+    "react-toastify": "^11.0.5",
     "sonner": "^2.0.3",
     "swiper": "^11.2.8",
     "typewriter-effect": "^2.22.0",
     "yup": "^1.6.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "eject": "react-scripts eject"
   },
   "eslintConfig": {

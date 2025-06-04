@@ -12,8 +12,6 @@ node_modules/
 
 # Misc
 .DS_Store
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -25,10 +23,10 @@ yarn-error.log*
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 
 # Server
 server/uploads/
 server/.env 
+config.bat
